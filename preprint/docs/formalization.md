@@ -6,10 +6,10 @@ The Lean development verifies the **global countable-effect theorem for concrete
 
 - Lean: `leanprover/lean4:v4.24.0`.
 - mathlib: `f897ebcf72cd16f89ab4577d0c826cd14afaafc7`.
-- Dependency lock: [lake-manifest.json](../formal/lake-manifest.json).
-- Build and audit: run `bash scripts/verify.sh` from the project root.
-- Public declarations audited: [Audit.lean](../formal/Audit.lean).
-- Transcripts: [build](../verification/lean-build.txt), [axiom audit](../verification/axioms.txt), and [compiler version](../verification/toolchain.txt).
+- Dependency lock: [lake-manifest.json](../../lean/lake-manifest.json).
+- Build and audit: run `bash lean/scripts/verify.sh` from the project root.
+- Public declarations audited: [Audit.lean](../../lean/Audit.lean).
+- Transcripts: [build](../../lean/verification/lean-build.txt), [axiom audit](../../lean/verification/axioms.txt), and [compiler version](../../lean/verification/toolchain.txt).
 
 The development uses classical reasoning. The audited results depend only on `propext`, `Classical.choice`, and `Quot.sound`, Lean's standard logical axioms. There are no project-specific axioms or admitted proofs. The audit script rejects any additional dependency, including `sorryAx`. Compilation and the axiom audit concern the exact formal statements below; they do not automatically validate unformalized prose, bibliography, priority, or empirical claims.
 
@@ -19,24 +19,24 @@ All declarations below are in the `CountableQuantum` namespace.
 
 | Paper claim or proof obligation | Lean declaration | Source |
 | --- | --- | --- |
-| Countable affine separation in every nonempty open set | `exists_injective_affine_evaluation` | [Separation.lean](../formal/CountableQuantum/Separation.lean) |
-| Small Hermitian perturbations of the identity remain positive definite | `one_add_selfAdjoint_posDef` | [Density.lean](../formal/CountableQuantum/Density.lean) |
-| Trace normalization preserves positive definiteness and gives trace one | `normalizePositiveMatrix_posDef`, `normalizePositiveMatrix_trace` | [Density.lean](../formal/CountableQuantum/Density.lean) |
-| Countable full-rank separator existence for actual Hermitian matrices | `exists_density_separator` | [Matrices.lean](../formal/CountableQuantum/Matrices.lean) |
-| Preservation and reflection of cospan kernel bisimilarity | `NatTrans.preserves_kernel_bisim`, `NatTrans.reflects_kernel_bisim` | [Coalgebra.lean](../formal/CountableQuantum/Coalgebra.lean) |
-| Finite powerset and action-label lifts | `NatTrans.labelled_finiteChoice_kernel_bisim_iff` | [Coalgebra.lean](../formal/CountableQuantum/Coalgebra.lean) |
-| Finite weighted distributions and natural coefficient evaluation | `WeightedFamily.toEndofunctor`, `WeightedEvaluation.toNatTrans` | [Weighted.lean](../formal/CountableQuantum/Weighted.lean) |
-| Injection on allowed coefficients implies injection on admissible distributions | `WeightedEvaluation.toNatTrans_injective` | [Weighted.lean](../formal/CountableQuantum/Weighted.lean) |
-| Binary partial-sum closure implies the required finite-sum closure | `EffectDomain.ofBinary` | [QuantumWeights.lean](../formal/CountableQuantum/QuantumWeights.lean) |
-| Born probabilities are nonnegative and bounded by one | `born_nonneg`, `born_le_one` | [QuantumWeights.lean](../formal/CountableQuantum/QuantumWeights.lean) |
-| Born maps admissible quantum distributions to subprobabilities | `bornEvaluation` | [QuantumWeights.lean](../formal/CountableQuantum/QuantumWeights.lean) |
-| A countable effect domain admits a full-rank separating density matrix | `exists_separating_density` | [QuantumWeights.lean](../formal/CountableQuantum/QuantumWeights.lean) |
-| One state works for every labelled finite-choice coalgebra over that domain | `exists_uniform_born_kernel_bisim_iff` | [QuantumWeights.lean](../formal/CountableQuantum/QuantumWeights.lean) |
-| Equivalence under every density matrix, with labels and finite choices | `countable_born_all_states_kernel_bisim_iff` | [QuantumWeights.lean](../formal/CountableQuantum/QuantumWeights.lean) |
-| Equivalence under every density matrix for the base subdistribution functor | `countable_born_subdistribution_all_states_kernel_bisim_iff` | [QuantumWeights.lean](../formal/CountableQuantum/QuantumWeights.lean) |
-| Infinite probability families have no positive uniform gap | `no_uniform_positive_probability_gap` | [NormGap.lean](../formal/CountableQuantum/NormGap.lean) |
-| Finite injective families have a positive gap | `finite_injective_family_has_positive_gap` | [NormGap.lean](../formal/CountableQuantum/NormGap.lean) |
-| Certified intervals are disjoint when four times the error is below the true gap | `certified_intervals_disjoint_of_four_mul_error_lt_gap` | [NormGap.lean](../formal/CountableQuantum/NormGap.lean) |
+| Countable affine separation in every nonempty open set | `exists_injective_affine_evaluation` | [Separation.lean](../../lean/CountableQuantum/Separation.lean) |
+| Small Hermitian perturbations of the identity remain positive definite | `one_add_selfAdjoint_posDef` | [Density.lean](../../lean/CountableQuantum/Density.lean) |
+| Trace normalization preserves positive definiteness and gives trace one | `normalizePositiveMatrix_posDef`, `normalizePositiveMatrix_trace` | [Density.lean](../../lean/CountableQuantum/Density.lean) |
+| Countable full-rank separator existence for actual Hermitian matrices | `exists_density_separator` | [Matrices.lean](../../lean/CountableQuantum/Matrices.lean) |
+| Preservation and reflection of cospan kernel bisimilarity | `NatTrans.preserves_kernel_bisim`, `NatTrans.reflects_kernel_bisim` | [Coalgebra.lean](../../lean/CountableQuantum/Coalgebra.lean) |
+| Finite powerset and action-label lifts | `NatTrans.labelled_finiteChoice_kernel_bisim_iff` | [Coalgebra.lean](../../lean/CountableQuantum/Coalgebra.lean) |
+| Finite weighted distributions and natural coefficient evaluation | `WeightedFamily.toEndofunctor`, `WeightedEvaluation.toNatTrans` | [Weighted.lean](../../lean/CountableQuantum/Weighted.lean) |
+| Injection on allowed coefficients implies injection on admissible distributions | `WeightedEvaluation.toNatTrans_injective` | [Weighted.lean](../../lean/CountableQuantum/Weighted.lean) |
+| Binary partial-sum closure implies the required finite-sum closure | `EffectDomain.ofBinary` | [QuantumWeights.lean](../../lean/CountableQuantum/QuantumWeights.lean) |
+| Born probabilities are nonnegative and bounded by one | `born_nonneg`, `born_le_one` | [QuantumWeights.lean](../../lean/CountableQuantum/QuantumWeights.lean) |
+| Born maps admissible quantum distributions to subprobabilities | `bornEvaluation` | [QuantumWeights.lean](../../lean/CountableQuantum/QuantumWeights.lean) |
+| A countable effect domain admits a full-rank separating density matrix | `exists_separating_density` | [QuantumWeights.lean](../../lean/CountableQuantum/QuantumWeights.lean) |
+| One state works for every labelled finite-choice coalgebra over that domain | `exists_uniform_born_kernel_bisim_iff` | [QuantumWeights.lean](../../lean/CountableQuantum/QuantumWeights.lean) |
+| Equivalence under every density matrix, with labels and finite choices | `countable_born_all_states_kernel_bisim_iff` | [QuantumWeights.lean](../../lean/CountableQuantum/QuantumWeights.lean) |
+| Equivalence under every density matrix for the base subdistribution functor | `countable_born_subdistribution_all_states_kernel_bisim_iff` | [QuantumWeights.lean](../../lean/CountableQuantum/QuantumWeights.lean) |
+| Infinite probability families have no positive uniform gap | `no_uniform_positive_probability_gap` | [NormGap.lean](../../lean/CountableQuantum/NormGap.lean) |
+| Finite injective families have a positive gap | `finite_injective_family_has_positive_gap` | [NormGap.lean](../../lean/CountableQuantum/NormGap.lean) |
+| Certified intervals are disjoint when four times the error is below the true gap | `certified_intervals_disjoint_of_four_mul_error_lt_gap` | [NormGap.lean](../../lean/CountableQuantum/NormGap.lean) |
 
 ## Mathematical correspondence
 

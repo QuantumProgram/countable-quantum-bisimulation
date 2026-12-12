@@ -24,6 +24,6 @@ The bibliography contains 15 works. Every entry is cited at a relevant point in 
 
 The categorical reflection lemma is an existing result, explicitly attributed to Theorem 8 of Ceragioli et al. The discussion of Bartels et al. concerns the cocongruence mechanism; the manuscript does not import an unrestricted Aczel–Mendler reflection theorem. Quantum Markov-chain model checking and symbolic process bisimulation are related settings, not definitions of the kernel equivalence used here.
 
-The 2020 mathlib paper identifies the library and its development. The exact Lean 4 implementation used for this project is specified separately by `formal/lean-toolchain`, the pinned mathlib commit, and `formal/lake-manifest.json`.
+The 2020 mathlib paper identifies the library and its development. The exact Lean 4 implementation used for this project is specified separately by `lean/lean-toolchain`, the pinned mathlib commit, and `lean/lake-manifest.json`.
 
 Lindemann is cited only for transcendence. The computability discussion uses the standard framework of computable analysis and does not attribute the project's collision construction to that reference. Bibliographic verification is not a proof of research priority.

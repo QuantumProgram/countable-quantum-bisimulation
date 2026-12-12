@@ -8,11 +8,11 @@ The note also proves a local reachable-state version, gives an explicit computab
 
 ## Read
 
-- [Paper (PDF)](paper/main.pdf)
-- [Reference coverage and source checks](docs/reference-audit.md)
-- [Formalization coverage and theorem map](docs/formalization.md)
-- [Lean sources](formal/CountableQuantum/)
-- [Research target survey](docs/research-targets.md), [proof notes](docs/countable-bisimulation-proof.md), and [computability notes](docs/separating-state-boundaries.md)
+- [Paper (PDF)](preprint/main.pdf)
+- [Reference coverage and source checks](preprint/docs/reference-audit.md)
+- [Formalization coverage and theorem map](preprint/docs/formalization.md)
+- [Lean sources](lean/CountableQuantum/)
+- [Research target survey](preprint/docs/research-targets.md), [proof notes](preprint/docs/countable-bisimulation-proof.md), and [computability notes](preprint/docs/separating-state-boundaries.md)
 
 The paper is a technical note intended for a public repository. It has not undergone external peer review. The literature search is not a proof of priority. The formalization coverage document identifies exactly which results have been machine checked.
 
@@ -21,13 +21,13 @@ The paper is a technical note intended for a public repository. It has not under
 The proofs use Lean 4.24.0 and a pinned mathlib revision. With elan, Bash and Python 3 installed, run the following from the repository root.
 
 ```sh
-cd formal
+cd lean
 lake exe cache get
 cd ..
-bash scripts/verify.sh
+bash lean/scripts/verify.sh
 ```
 
-The script builds the formal development, checks the public declarations in `formal/Audit.lean` and writes the results to `verification/`. The audit accepts only the standard axioms `propext`, `Classical.choice` and `Quot.sound`.
+The script builds the formal development, checks the public declarations in `lean/Audit.lean` and writes the results to `lean/verification/`. The audit accepts only the standard axioms `propext`, `Classical.choice` and `Quot.sound`.
 
 ## Interpretation
 
