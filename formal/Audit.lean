@@ -1,0 +1,23 @@
+import CountableQuantum
+
+-- Each listed result is checked for dependencies outside Lean's standard
+-- logical basis by scripts/check_axioms.py. In particular, sorryAx is rejected.
+#print axioms CountableQuantum.exists_injective_affine_evaluation
+#print axioms CountableQuantum.one_add_selfAdjoint_posDef
+#print axioms CountableQuantum.normalizePositiveMatrix_trace
+#print axioms CountableQuantum.exists_density_separator
+#print axioms CountableQuantum.NatTrans.preserves_kernel_bisim
+#print axioms CountableQuantum.NatTrans.reflects_kernel_bisim
+#print axioms CountableQuantum.NatTrans.labelled_finiteChoice_kernel_bisim_iff
+#print axioms CountableQuantum.WeightedEvaluation.toNatTrans_injective
+#print axioms CountableQuantum.WeightedEvaluation.labelled_finiteChoice_kernel_bisim_iff
+#print axioms CountableQuantum.born_nonneg
+#print axioms CountableQuantum.born_le_one
+#print axioms CountableQuantum.born_kernel_bisim_iff
+#print axioms CountableQuantum.exists_separating_density
+#print axioms CountableQuantum.exists_uniform_born_kernel_bisim_iff
+#print axioms CountableQuantum.countable_born_all_states_kernel_bisim_iff
+#print axioms CountableQuantum.countable_born_subdistribution_all_states_kernel_bisim_iff
+#print axioms CountableQuantum.no_uniform_positive_probability_gap
+#print axioms CountableQuantum.finite_injective_family_has_positive_gap
+#print axioms CountableQuantum.certified_intervals_disjoint_of_four_mul_error_lt_gap

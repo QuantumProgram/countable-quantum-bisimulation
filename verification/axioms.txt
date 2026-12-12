@@ -1,0 +1,27 @@
+'CountableQuantum.exists_injective_affine_evaluation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CountableQuantum.one_add_selfAdjoint_posDef' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CountableQuantum.normalizePositiveMatrix_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CountableQuantum.exists_density_separator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CountableQuantum.NatTrans.preserves_kernel_bisim' does not depend on any axioms
+'CountableQuantum.NatTrans.reflects_kernel_bisim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CountableQuantum.NatTrans.labelled_finiteChoice_kernel_bisim_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CountableQuantum.WeightedEvaluation.toNatTrans_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CountableQuantum.WeightedEvaluation.labelled_finiteChoice_kernel_bisim_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CountableQuantum.born_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CountableQuantum.born_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CountableQuantum.born_kernel_bisim_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CountableQuantum.exists_separating_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CountableQuantum.exists_uniform_born_kernel_bisim_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CountableQuantum.countable_born_all_states_kernel_bisim_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CountableQuantum.countable_born_subdistribution_all_states_kernel_bisim_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CountableQuantum.no_uniform_positive_probability_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CountableQuantum.finite_injective_family_has_positive_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CountableQuantum.certified_intervals_disjoint_of_four_mul_error_lt_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
